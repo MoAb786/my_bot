@@ -7,7 +7,6 @@ Panels:
         - /Global Options1
         - /Status1
         - /RobotModel1
-        - /RobotModel1/Status1
       Splitter Ratio: 0.5
     Tree Height: 407
   - Class: rviz_common/Selection
@@ -58,6 +57,8 @@ Visualization Manager:
           Value: true
         chassis:
           Value: true
+        laser_frame:
+          Value: true
         left_front_wheel:
           Value: true
         left_rear_wheel:
@@ -74,7 +75,8 @@ Visualization Manager:
       Tree:
         base_link:
           chassis:
-            {}
+            laser_frame:
+              {}
           left_front_wheel:
             {}
           left_rear_wheel:
@@ -108,6 +110,11 @@ Visualization Manager:
           Show Axes: false
           Show Trail: false
         chassis:
+          Alpha: 1
+          Show Axes: false
+          Show Trail: false
+          Value: true
+        laser_frame:
           Alpha: 1
           Show Axes: false
           Show Trail: false
@@ -186,25 +193,25 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 1.4509011507034302
+      Distance: 1.0109554529190063
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0
-        Y: 0
-        Z: 0
+        X: -0.013894027099013329
+        Y: 0.08292141556739807
+        Z: -0.09490075707435608
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
       Name: Current View
       Near Clip Distance: 0.009999999776482582
-      Pitch: 0.5547981262207031
+      Pitch: 0.514798641204834
       Target Frame: <Fixed Frame>
       Value: Orbit (rviz_default_plugins)
-      Yaw: 1.220394492149353
+      Yaw: 1.290400743484497
     Saved: ~
 Window Geometry:
   Displays:
